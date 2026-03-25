@@ -58,3 +58,13 @@ GESTION_MATERIELLE_INFORMATIQUE/
 > ⚠️ La base de données n’est pas incluse dans le dépôt. Il est recommandé de créer la base et les tables via un script SQL ou phpMyAdmin.
 
 ---
+### Queques illustrations :
+<img width="1862" height="899" alt="Capture d&#39;écran 2026-03-25 111116" src="https://github.com/user-attachments/assets/64b2393f-5e51-4f34-886d-b41a7e07dd9d" />
+<img width="1311" height="899" alt="Capture d&#39;écran 2026-03-25 111138" src="https://github.com/user-attachments/assets/96d5c7f2-7881-4a9b-951b-2429d6cbb388" />
+<img width="1409" height="865" alt="Capture d&#39;écran 2026-03-25 111447" src="https://github.com/user-attachments/assets/778d5be5-31eb-4da6-bf95-29a1ad791c1d" />
+<img width="1821" height="548" alt="Capture d&#39;écran 2026-03-25 111222" src="https://github.com/user-attachments/assets/ed22b868-1f9e-4efb-8e78-3f5573c1029b" />
+
+
+
+
+
